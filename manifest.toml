@@ -5,7 +5,7 @@ name = "Kanboard"
 description.en = "Kanban project management software"
 description.fr = "Logiciel de gestion de projet Kanban"
 
-version = "1.2.59~ynh1"
+version = "1.2.60~ynh1"
 
 maintainers = []
 
@@ -50,8 +50,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/kanboard/kanboard/archive/refs/tags/v1.2.59.tar.gz"
-        sha256 = "61625654aed05597c334abd6e0d84f2d5b9d9abdea112ba2dac19b7be798da94"
+        url = "https://github.com/kanboard/kanboard/archive/refs/tags/v1.2.60.tar.gz"
+        sha256 = "2f1c1462a69df233083cad9e2a8f6c3d2dc047a53123d441ed15c17651932f1e"
         autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
@@ -73,7 +73,7 @@ ram.runtime = "50M"
     logout.allowed = "visitors"
 
     [resources.apt]
-    packages = "mariadb-server, php8.4-opcache, php8.4-curl, php8.4-gd, php8.4-zip, php8.4-xml, php8.4-mbstring, php8.4-mysql, php8.4-ldap, php8.4-cli, php8.4-json"
+    packages = "mariadb-server, php8.5-opcache, php8.5-curl, php8.5-gd, php8.5-zip, php8.5-xml, php8.5-mbstring, php8.5-mysql, php8.5-ldap, php8.5-cli, php8.5-json"
 
     [resources.database]
     type = "mysql"
